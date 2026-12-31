@@ -30,13 +30,16 @@ python evaluar.py                                    # baselines, metricas.csv y
 
 ## Datos
 
-No están en el repositorio. Se copian desde Google Drive con [rclone](https://rclone.org/drive/), con un acceso llamado `gdrive`:
+No están en el repositorio. Se bajan de Google Drive (`datos_tesis.zip`) y se descomprimen conservando las carpetas:
 
 ```bash
 pip install -r requirements.txt
 export DATOS_TESIS=/ruta/a/los/datos   # por defecto, /data/jortega
-./datos_drive.sh bajar
+unzip datos_tesis.zip -d "$DATOS_TESIS"
 ```
+
+El zip no trae los modelos AutoGluon. Para simular sin ellos se usa `simular.py --modelo lightgbm`; para tener el de
+destinos, `entrenar_destinos.py`.
 
 Los resultados quedan en `$DATOS_TESIS/datos_con_feature_engineering_ordenado/`. El Censo, la Casen, la EOD y ADATRAP
 tienen sus propias condiciones de uso.
