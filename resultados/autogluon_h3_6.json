@@ -1,0 +1,92 @@
+{
+  "segundos_limite": 7200,
+  "mejor_modelo": "WeightedEnsemble_L3",
+  "modelos": [
+    {
+      "model": "WeightedEnsemble_L3",
+      "score_val": -0.5373947120065891,
+      "fit_time": 5589.947311162949
+    },
+    {
+      "model": "WeightedEnsemble_L2",
+      "score_val": -0.5387760341606783,
+      "fit_time": 2289.0017399787903
+    },
+    {
+      "model": "XGBoost_BAG_L1",
+      "score_val": -0.5652132909084168,
+      "fit_time": 269.19296956062317
+    },
+    {
+      "model": "NeuralNetFastAI_BAG_L2",
+      "score_val": -0.6052652613153153,
+      "fit_time": 5555.028768539429
+    },
+    {
+      "model": "NeuralNetTorch_BAG_L1",
+      "score_val": -0.6097533793889969,
+      "fit_time": 1088.707646369934
+    },
+    {
+      "model": "NeuralNetFastAI_BAG_L1",
+      "score_val": -0.6149597202898541,
+      "fit_time": 886.6760497093201
+    },
+    {
+      "model": "CatBoost_BAG_L1",
+      "score_val": -0.6264555139734912,
+      "fit_time": 1022.5500047206879
+    },
+    {
+      "model": "LightGBMXT_BAG_L1",
+      "score_val": -0.6978177353190705,
+      "fit_time": 571.2991561889648
+    },
+    {
+      "model": "RandomForestGini_BAG_L1",
+      "score_val": -0.9257443327235423,
+      "fit_time": 22.64244055747986
+    },
+    {
+      "model": "RandomForestEntr_BAG_L1",
+      "score_val": -0.9359964442651132,
+      "fit_time": 29.980424165725708
+    },
+    {
+      "model": "ExtraTreesGini_BAG_L1",
+      "score_val": -1.0212130318969288,
+      "fit_time": 15.709372997283936
+    },
+    {
+      "model": "ExtraTreesEntr_BAG_L1",
+      "score_val": -1.0768393848099782,
+      "fit_time": 18.963146448135376
+    },
+    {
+      "model": "LightGBMXT_BAG_L2",
+      "score_val": -1.3844273440156523,
+      "fit_time": 5970.636366605759
+    },
+    {
+      "model": "LightGBM_BAG_L1",
+      "score_val": -1.4470131416050704,
+      "fit_time": 221.15069031715393
+    },
+    {
+      "model": "LightGBMLarge_BAG_L1",
+      "score_val": -1.4969899254297203,
+      "fit_time": 508.94156217575073
+    },
+    {
+      "model": "CatBoost_r177_BAG_L1",
+      "score_val": -1.6062020659943246,
+      "fit_time": 51.109002113342285
+    },
+    {
+      "model": "LightGBM_BAG_L2",
+      "score_val": -1.8242955489333248,
+      "fit_time": 4961.810579538345
+    }
+  ],
+  "segundos": 8552
+}

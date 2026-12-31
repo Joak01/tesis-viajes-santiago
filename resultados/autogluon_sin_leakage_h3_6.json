@@ -1,0 +1,87 @@
+{
+  "segundos_limite": 7200,
+  "mejor_modelo": "WeightedEnsemble_L3",
+  "modelos": [
+    {
+      "model": "WeightedEnsemble_L3",
+      "score_val": -0.7728491916140445,
+      "fit_time": 5851.614824056625
+    },
+    {
+      "model": "WeightedEnsemble_L2",
+      "score_val": -0.7763695488694329,
+      "fit_time": 2382.3159379959106
+    },
+    {
+      "model": "XGBoost_BAG_L1",
+      "score_val": -0.8016702675390629,
+      "fit_time": 241.54138779640198
+    },
+    {
+      "model": "CatBoost_BAG_L1",
+      "score_val": -0.869038626271018,
+      "fit_time": 1107.3719053268433
+    },
+    {
+      "model": "NeuralNetFastAI_BAG_L2",
+      "score_val": -0.869492259566147,
+      "fit_time": 5814.0531578063965
+    },
+    {
+      "model": "NeuralNetTorch_BAG_L1",
+      "score_val": -0.8795134536161163,
+      "fit_time": 1210.7818126678467
+    },
+    {
+      "model": "LightGBMXT_BAG_L1",
+      "score_val": -0.912782766911531,
+      "fit_time": 684.0179915428162
+    },
+    {
+      "model": "NeuralNetFastAI_BAG_L1",
+      "score_val": -0.9133577765461289,
+      "fit_time": 851.4379696846008
+    },
+    {
+      "model": "RandomForestGini_BAG_L1",
+      "score_val": -1.1293362941755014,
+      "fit_time": 25.50121283531189
+    },
+    {
+      "model": "ExtraTreesGini_BAG_L1",
+      "score_val": -1.1322410541593604,
+      "fit_time": 17.71739363670349
+    },
+    {
+      "model": "RandomForestEntr_BAG_L1",
+      "score_val": -1.1388768142663477,
+      "fit_time": 33.30405592918396
+    },
+    {
+      "model": "ExtraTreesEntr_BAG_L1",
+      "score_val": -1.1941924067378098,
+      "fit_time": 20.77701687812805
+    },
+    {
+      "model": "LightGBMLarge_BAG_L1",
+      "score_val": -1.406116205600944,
+      "fit_time": 311.36980843544006
+    },
+    {
+      "model": "LightGBM_BAG_L1",
+      "score_val": -1.6303046942939667,
+      "fit_time": 222.0773434638977
+    },
+    {
+      "model": "LightGBMXT_BAG_L2",
+      "score_val": -1.67643659003036,
+      "fit_time": 5782.98358798027
+    },
+    {
+      "model": "LightGBM_BAG_L2",
+      "score_val": -2.0660717293477293,
+      "fit_time": 4934.688763856888
+    }
+  ],
+  "segundos": 8605
+}

@@ -1,0 +1,9 @@
+{
+  "n_estimators": 45,
+  "max_depth": 34,
+  "min_samples_split": 15,
+  "min_samples_leaf": 1,
+  "max_features": "sqrt",
+  "max_samples": 0.6061695553391381,
+  "segundos": 58
+}

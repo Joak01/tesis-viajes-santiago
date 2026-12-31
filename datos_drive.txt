@@ -1,0 +1,14 @@
+- __pycache__/**
++ /datos_con_feature_engineering_ordenado/**
++ /chile-latest.osm.pbf
++ /viajes_aves/datos_tesis/datos_tesis/aves_git/src/**
++ /viajes_aves/datos_tesis/datos_tesis/aves_git/LICENSE
++ /viajes_aves/datos_tesis/datos_tesis/aves_git/data/external/EOD_STGO/**
++ /DATOS/CENSO/**
++ /DATOS/CASEN_2017/**
++ /DATOS/ADATRAP/**
++ /DATOS/metro/**
++ /DATOS/CAMILA/unzipped/archivos-codigos/archivos/capas_base_r13/**
++ /DATOS/CAMILA/unzipped/archivos-codigos/archivos/Censo2017_ManzanaEntidad_CSV/**
++ /DATOS/CAMILA/unzipped/archivos-codigos/archivos/Censo2017_Microdatos_CSV/**
+- *

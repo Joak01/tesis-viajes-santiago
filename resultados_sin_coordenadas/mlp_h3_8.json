@@ -1,0 +1,11 @@
+{
+  "n_layers": 3,
+  "hidden_dim_0": 512,
+  "hidden_dim_1": 448,
+  "hidden_dim_2": 448,
+  "dropout": 0.36217316325042603,
+  "lr": 0.002444172417844445,
+  "batch_size": 128,
+  "weight_decay": 0.00021280674608232608,
+  "segundos": 124
+}

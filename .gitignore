@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+modelos_autogluon*/
+*.npz
+*.parquet
+*.joblib
+*.log

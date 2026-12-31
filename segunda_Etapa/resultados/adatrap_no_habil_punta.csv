@@ -1,0 +1,9 @@
+,viajes (miles),km medio,CPC H3-7,CPC H3-6,corr. salidas,corr. llegadas
+ADATRAP (referencia),184.827,9.345,,,,
+ADATRAP 2019,186.596,9.406,0.884,0.962,0.997,0.999
+"EOD 2012, bus y Metro",65.813,9.843,0.138,0.521,0.332,0.906
+"EOD 2012, todos los modos",132.588,8.131,0.164,0.555,0.442,0.883
+"Censo, AutoGluon",388.277,9.412,0.676,0.82,0.731,0.977
+"Censo, LightGBM",388.372,9.482,0.675,0.82,0.735,0.977
+"Censo, LightGBM, todos los modos",796.824,7.671,0.625,0.748,0.757,0.973
+Censo sin estructura OD,388.277,12.084,0.633,0.749,0.731,0.977
